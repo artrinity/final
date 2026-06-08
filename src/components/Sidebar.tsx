@@ -17,8 +17,8 @@ export default function Sidebar() {
     <aside className="w-64 bg-slate-900 flex flex-col border-r border-slate-800 shrink-0 hidden md:flex h-full">
       <div className="p-6">
         <div className="flex items-center gap-3 mb-8">
-          <div className="w-8 h-8 bg-emerald-500 rounded-lg flex items-center justify-center font-bold text-white">K</div>
-          <h1 className="text-white font-bold text-lg tracking-tight">KonveksiFlow</h1>
+          <div className="w-8 h-8 bg-emerald-500 rounded-lg flex items-center justify-center font-bold text-white">A</div>
+          <h1 className="text-white font-bold text-lg tracking-tight">Artrinity Design</h1>
         </div>
         <nav className="space-y-1">
           {navItems.map((item) => {

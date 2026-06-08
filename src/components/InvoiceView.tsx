@@ -76,9 +76,9 @@ export default function InvoiceView() {
         {/* Header */}
         <div className="flex justify-between items-start border-b border-slate-100 pb-8 mb-8">
           <div className="flex items-center gap-3">
-             <div className="w-10 h-10 bg-emerald-500 rounded-lg flex items-center justify-center font-bold text-white text-xl">K</div>
+             <div className="w-10 h-10 bg-emerald-500 rounded-lg flex items-center justify-center font-bold text-white text-xl">A</div>
              <div>
-               <div className="font-bold text-xl text-slate-900 tracking-tight">KonveksiFlow</div>
+               <div className="font-bold text-xl text-slate-900 tracking-tight">Artrinity Design</div>
                <p className="text-slate-500 text-xs mt-1">Sistem Manajemen Produksi Cerdas.</p>
              </div>
           </div>
@@ -167,7 +167,7 @@ export default function InvoiceView() {
               <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-2">Informasi Pembayaran</p>
               <div className="text-xs text-slate-600 space-y-1 p-3 bg-slate-50 rounded-lg border border-slate-100">
                 <p className="font-bold text-slate-800">BCA - 890123456</p>
-                <p>a.n KonveksiFlow Nusantara</p>
+                <p>a.n Artrinity Design</p>
               </div>
             </div>
           </div>
